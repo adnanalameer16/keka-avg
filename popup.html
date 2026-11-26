@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 320px; font-family: system-ui, sans-serif; padding: 12px; background: #1e1e2e; color: #cdd6f4; margin: 0; }
+    .row { display: flex; gap: 6px; margin-bottom: 8px; align-items: center; }
+    label { font-size: 12px; color: #a6adc8; white-space: nowrap; }
+    input { flex: 1; padding: 6px; border-radius: 6px; border: 1px solid #45475a; background: #313244; color: #cdd6f4; }
+    #daysLeftInput { max-width: 60px; flex: none; text-align: center; }
+    button { padding: 6px 12px; background: #89b4fa; color: #11111b; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+    button:hover { background: #b4befe; }
+    #summary { background: #313244; padding: 10px; border-radius: 6px; font-size: 13px; line-height: 1.6; white-space: pre-wrap; }
+    #details { margin-top: 10px; max-height: 220px; overflow-y: auto; font-size: 11px; font-family: monospace; color: #a6adc8; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <input type="month" id="monthInput" />
+    <button id="calcBtn">Calculate</button>
+  </div>
+  <div class="row" id="daysLeftRow" style="display: none;">
+    <label for="daysLeftInput">Working days left (incl. today):</label>
+    <input type="number" id="daysLeftInput" min="0" max="31" value="0" />
+  </div>
+  <div id="summary">Open your Keka tab and click Calculate.</div>
+  <div id="details"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

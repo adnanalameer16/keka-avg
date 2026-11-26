@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Keka Biometric Average",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://*.keka.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
